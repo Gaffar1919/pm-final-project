@@ -16,6 +16,6 @@
 - **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _For dispatchers and fleet coordinators who make time-critical decisions all day, Spotlight is a focused operations workspace that shows what needs action right now and hides the rest. Unlike today's all-in-one interface, which makes them hunt through admin and compliance layers, it lets them act on a problem in seconds while enterprise capabilities stay one search away for the roles that need them_
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative?:** _Indeed it is at a high risk since all the data and information is not captured in the designated tool_
+- **Is the moment of misery a systemic problem or an edge case?:** _It is the user acceptance or the change management problem_
+- **Does the value proposition remove the obstacle you identified?:** _It should motivate the users to move from other offline tools/application to this product_
