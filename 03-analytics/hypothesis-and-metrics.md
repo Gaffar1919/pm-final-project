@@ -31,3 +31,18 @@
 - **Guardrail metric: the metric that must not drop:** _(not filled in)_
 - **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
 - **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+
+- # Hypothesis & Success Metrics (Module 3)
+
+## Pre-work · Hypothesis check
+- **Role , who you are solving for (from M2):** _(not filled in)_
+- **Goal , what this user is ultimately trying to achieve:** _(not filled in)_
+- **Friction / moment of misery , the specific pain blocking their goal:** _(not filled in)_
+- **Current workaround , the external tool or manual process they rely on (M2):** _(not filled in)_
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** _(not filled in)_
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** _(not filled in)_
+
+## Read your data snapshots
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** The funnel supports the friction point on depth, not acquisition, and the pre-Spotlight cohort decline shows the problem was worsening. It shows decline rather than a plateau, and the fall in search-to-play suggests part of the problem lies outside curation.
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** Every Spotlight cohort retains better than every Full Library cohort at the same age, and the gap widens from +11 points at month 1 to +18 at month 3, consistent with curation replacing a weak Trending workaround. Because cohorts are not randomized and not segmented, this supports the hypothesis without proving it.
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** The data is consistent with the moment of misery: the largest segment leans on Trending (61%), engages least (1.1 sessions per week) and carries the lowest LTV ($8.40), yet churns 22 points less when exposed to curation. It does not capture the experience itself, so we'd validate it with interviews and browse-abandonment data.
