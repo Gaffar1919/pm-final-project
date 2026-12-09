@@ -32,4 +32,5 @@ The quote (primary evidence)
 UXR-01, Diego, delivery driver, 3 years
 
 This one quote carries all three things your slide needs: the context (rain, doorstep, one hand), the friction (three screens), and the behavior (texting instead).
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** _(not filled in)_
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html): <img width="1536" height="776" alt="image" src="https://github.com/user-attachments/assets/b36120e4-061c-4482-8997-18bb0020d83a" />
+
