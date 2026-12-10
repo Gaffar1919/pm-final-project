@@ -22,3 +22,5 @@
 - **Your "Now" lane: the 2 to 3 quick wins you will build first:** _(not filled in)_
 - **What you cut, and the "no" you are protecting the scope from:** _(not filled in)_
 - **Prototype or roadmap screenshot link:** _(not filled in)_
+- <img width="559" height="283" alt="image" src="https://github.com/user-attachments/assets/c74ebf1d-b123-4df7-a02e-aa04b798981a" />
+
